@@ -1,0 +1,6 @@
+{
+  "name": "KnowSphere 3D",
+  "description": "Intelligent Document Knowledge & Deterministic Question Answering System using Structured SPO Triples, Rule-Based Inference, and Interactive 3D Knowledge Graphs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
